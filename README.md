@@ -1,17 +1,28 @@
-# dialx
+# DialX
 
-A new Flutter project.
+A Flutter Android dialer and contacts app. Dial or save a number, then tap call and the phone's native dialer opens with that number pre-filled.
 
-## Getting Started
+## Features
+- In-app dial pad with a save button
+- Contacts: add, edit, delete, with local persistence
+- Search by name or number
+- Recent history of dialed numbers
+- Undo for deleted contacts
+- Favorites, colored avatars, alphabet headers, sort options, swipe actions
+- Dark and light theme toggle
 
-This project is a starting point for a Flutter application.
+## Data structures (hand-built)
+- Hash table: contact storage and lookup
+- Trie: name and number search
+- Singly linked list: recent activity
+- Stack: undo delete
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
+```bash
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech
+- Flutter / Dart
+- Android only
